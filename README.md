@@ -1,6 +1,6 @@
 # Coffeee ☕️
 
-Bu proje bir kahve sipariş uygulamasıdır. Next.js + TypeScript + Tailwind teknolojileriyle geliştirilmiştir.
+Bu proje bir kahve sipariş uygulamasıdır. Next.js + TypeScript + Tailwind teknolojileriyle geliştirilmiştirr.
 
 ## Ekran Görüntüsü
 
